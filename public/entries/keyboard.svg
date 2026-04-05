@@ -1,0 +1,25 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#F5F3FF"/>
+  <circle cx="960" cy="188" r="170" fill="#DDD6FE"/>
+  <circle cx="234" cy="724" r="206" fill="#C4B5FD"/>
+  <rect x="208" y="264" width="784" height="372" rx="42" fill="#1F2937"/>
+  <rect x="240" y="296" width="720" height="308" rx="28" fill="#312E81"/>
+  <g fill="#EEF2FF">
+    <rect x="276" y="334" width="82" height="54" rx="12"/>
+    <rect x="376" y="334" width="82" height="54" rx="12"/>
+    <rect x="476" y="334" width="82" height="54" rx="12"/>
+    <rect x="576" y="334" width="82" height="54" rx="12"/>
+    <rect x="676" y="334" width="82" height="54" rx="12"/>
+    <rect x="776" y="334" width="82" height="54" rx="12"/>
+    <rect x="276" y="406" width="100" height="54" rx="12"/>
+    <rect x="394" y="406" width="82" height="54" rx="12"/>
+    <rect x="494" y="406" width="82" height="54" rx="12"/>
+    <rect x="594" y="406" width="82" height="54" rx="12"/>
+    <rect x="694" y="406" width="164" height="54" rx="12"/>
+    <rect x="276" y="478" width="140" height="54" rx="12"/>
+    <rect x="434" y="478" width="306" height="54" rx="12"/>
+    <rect x="758" y="478" width="100" height="54" rx="12"/>
+  </g>
+  <rect x="110" y="98" width="252" height="54" rx="27" fill="#111827" fill-opacity="0.08"/>
+  <text x="142" y="134" fill="#4C1D95" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">LifeDex Object Entry</text>
+</svg>

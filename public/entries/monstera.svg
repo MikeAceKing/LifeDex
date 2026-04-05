@@ -1,0 +1,13 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#ECFDF5"/>
+  <circle cx="976" cy="182" r="150" fill="#D1FAE5"/>
+  <circle cx="248" cy="694" r="208" fill="#A7F3D0"/>
+  <rect x="546" y="540" width="28" height="182" rx="14" fill="#166534"/>
+  <path d="M546 372C546 324 588 278 650 278C650 344 616 392 546 416V372Z" fill="#16A34A"/>
+  <path d="M574 470C574 412 626 356 706 356C706 438 652 500 574 524V470Z" fill="#22C55E"/>
+  <path d="M546 420C546 350 492 300 414 300C414 392 474 448 546 470V420Z" fill="#34D399"/>
+  <path d="M546 526C546 454 482 392 388 392C388 484 450 558 546 584V526Z" fill="#10B981"/>
+  <path d="M610 350L626 382M598 414L644 430M642 460L666 502M476 402L448 436M468 470L424 496M452 534L418 580" stroke="#064E3B" stroke-width="10" stroke-linecap="round"/>
+  <rect x="120" y="102" width="228" height="54" rx="27" fill="#111827" fill-opacity="0.08"/>
+  <text x="154" y="137" fill="#065F46" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">LifeDex Plant Entry</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#FFF7ED"/>
+  <circle cx="932" cy="186" r="172" fill="#FED7AA"/>
+  <circle cx="238" cy="736" r="206" fill="#FDE68A"/>
+  <rect x="266" y="274" width="668" height="430" rx="215" fill="#FFFFFF"/>
+  <rect x="390" y="348" width="420" height="280" rx="68" fill="#C2410C"/>
+  <rect x="416" y="374" width="368" height="228" rx="54" fill="#F59E0B"/>
+  <path d="M470 490C470 420 528 364 602 364C676 364 734 420 734 490C734 560 676 616 602 616C528 616 470 560 470 490Z" fill="#84CC16"/>
+  <path d="M526 490C526 450 560 416 602 416C644 416 678 450 678 490C678 530 644 564 602 564C560 564 526 530 526 490Z" fill="#65A30D"/>
+  <circle cx="602" cy="490" r="36" fill="#78350F"/>
+  <circle cx="712" cy="430" r="12" fill="#16A34A"/>
+  <circle cx="676" cy="398" r="10" fill="#16A34A"/>
+  <circle cx="746" cy="492" r="10" fill="#DC2626"/>
+  <rect x="108" y="98" width="232" height="54" rx="27" fill="#111827" fill-opacity="0.08"/>
+  <text x="140" y="134" fill="#9A3412" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">LifeDex Food Entry</text>
+</svg>
